@@ -1,0 +1,15 @@
+[submodule "dictionaries"]
+	path = dictionaries
+	url = https://github.com/AutoCookies/cdict.git
+	branch = .
+	shallow = true
+[submodule "helpcontent2"]
+	path = helpcontent2
+	url = https://github.com/AutoCookies/chelp.git
+	branch = .
+	shallow = true
+[submodule "translations"]
+	path = translations
+	url = https://github.com/AutoCookies/ctranslation.git
+	branch = .
+	shallow = true
